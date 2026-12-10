@@ -1,0 +1,20 @@
+{
+  "levels": [
+    { "level": 1, "name": "Rookie", "minXp": 0 },
+    { "level": 2, "name": "Explorer", "minXp": 100 },
+    { "level": 3, "name": "Challenger", "minXp": 250 },
+    { "level": 4, "name": "Advanced", "minXp": 500 },
+    { "level": 5, "name": "Master", "minXp": 900 },
+    { "level": 6, "name": "Legend", "minXp": 1500 }
+  ],
+  "xpRules": {
+    "correct": 10,
+    "difficultCorrect": 15,
+    "partial": 0,
+    "wrong": 0,
+    "perfectLessonBonus": 50,
+    "reviewCorrect": 5,
+    "bossBonus": 30,
+    "difficultLevels": ["A2", "B1", "B2", "C1", "C2"]
+  }
+}

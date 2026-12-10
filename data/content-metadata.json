@@ -1,0 +1,19 @@
+{
+  "contentVersion": "0.1.0",
+  "updated": "2026-12-10",
+  "license": "CC-BY-4.0",
+  "languages": ["de", "en", "fr", "es", "ar"],
+  "difficultyLevels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+  "wordTypes": ["noun", "verb", "adjective", "adverb", "phrase", "numeral"],
+  "reviewStatuses": {
+    "machine_drafted": "Maschinell erstellt, nicht muttersprachlich geprüft.",
+    "reviewed": "Von mindestens einer kundigen Person geprüft.",
+    "verified": "Von Muttersprachler:innen aller fünf Sprachen geprüft."
+  },
+  "reviewFlags": {
+    "needs_review": "Mehrdeutigkeit, regionale Variation oder Registerfrage – vorrangig zu prüfen."
+  },
+  "provenance": "Erstfassung durch ein KI-Werkzeug (Claude) im Rahmen der MVP-Entwicklung. Keine externe Quelle übernommen.",
+  "notesLanguage": "de",
+  "disclaimer": "Ein erfolgreicher technischer Test ersetzt keine linguistische Qualitätsprüfung."
+}

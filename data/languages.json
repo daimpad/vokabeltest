@@ -1,0 +1,20 @@
+{
+  "languages": [
+    { "code": "de", "endonym": "Deutsch", "dir": "ltr", "symbol": "DE", "script": "Latn",
+      "articles": ["der", "die", "das", "den", "dem", "des", "ein", "eine", "einen"],
+      "capitalizeNouns": true },
+    { "code": "en", "endonym": "English", "dir": "ltr", "symbol": "EN", "script": "Latn",
+      "articles": ["the", "a", "an"],
+      "capitalizeNouns": false },
+    { "code": "fr", "endonym": "Français", "dir": "ltr", "symbol": "FR", "script": "Latn",
+      "articles": ["le", "la", "les", "l'", "un", "une", "des", "du"],
+      "capitalizeNouns": false },
+    { "code": "es", "endonym": "Español", "dir": "ltr", "symbol": "ES", "script": "Latn",
+      "articles": ["el", "la", "los", "las", "un", "una", "unos", "unas"],
+      "capitalizeNouns": false },
+    { "code": "ar", "endonym": "العربية", "dir": "rtl", "symbol": "ع", "script": "Arab",
+      "articles": [],
+      "definitePrefix": "ال",
+      "capitalizeNouns": false }
+  ]
+}

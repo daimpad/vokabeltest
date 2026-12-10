@@ -1,0 +1,14 @@
+{
+  "achievements": [
+    { "id": "first_steps", "icon": "👣", "condition": { "type": "lessonsCompleted", "count": 1 } },
+    { "id": "perfect_score", "icon": "💯", "condition": { "type": "perfectTests", "count": 1 } },
+    { "id": "word_hunter", "icon": "🏹", "condition": { "type": "wordsLearned", "count": 50 } },
+    { "id": "polyglot", "icon": "🌐", "condition": { "type": "distinctTargetLanguages", "count": 3 } },
+    { "id": "comeback", "icon": "🔄", "condition": { "type": "comeback", "gapDays": 3 } },
+    { "id": "french_master", "icon": "🥐", "condition": { "type": "lessonsCompleted", "count": 10, "targetLang": "fr" } },
+    { "id": "english_explorer", "icon": "🧭", "condition": { "type": "lessonsCompleted", "count": 3, "targetLang": "en" } },
+    { "id": "arabic_starter", "icon": "✒️", "condition": { "type": "lessonsCompleted", "count": 1, "targetLang": "ar" } },
+    { "id": "spanish_challenger", "icon": "⚔️", "condition": { "type": "bossesPassed", "count": 1, "targetLang": "es" } },
+    { "id": "german_expert", "icon": "🏆", "condition": { "type": "lessonsCompleted", "count": 10, "targetLang": "de" } }
+  ]
+}

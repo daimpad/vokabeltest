@@ -1,0 +1,8 @@
+{
+  "intervalsDays": [0, 1, 2, 4, 7, 14, 30],
+  "learnedBox": 3,
+  "wrongResetsToBox": 1,
+  "partialKeepsBox": true,
+  "sessionSize": 12,
+  "note": "Leitner-System: Box n -> nächste Wiederholung nach intervalsDays[n] Tagen. Falsch -> zurück auf wrongResetsToBox."
+}

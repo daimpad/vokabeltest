@@ -1,0 +1,7140 @@
+[
+  {
+    "id": "greetings_001",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "hallo"
+      ],
+      "en": [
+        "hello",
+        "hi"
+      ],
+      "fr": [
+        "bonjour",
+        "salut"
+      ],
+      "es": [
+        "hola"
+      ],
+      "ar": [
+        "مرحبا"
+      ]
+    },
+    "acceptedVariants": {
+      "ar": [
+        "مرحباً",
+        "مرحبًا"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Hallo}}, ich heiße Sami.",
+      "en": "{{Hello}}, my name is Sami.",
+      "fr": "{{Bonjour}}, je m'appelle Sami.",
+      "es": "{{Hola}}, me llamo Sami.",
+      "ar": "{{مرحبا}}، اسمي سامي."
+    },
+    "notes": {
+      "fr": "„salut“ ist informell, „bonjour“ neutral."
+    },
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "image": "👋",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_002",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "tschüss",
+        "auf Wiedersehen"
+      ],
+      "en": [
+        "bye",
+        "goodbye"
+      ],
+      "fr": [
+        "au revoir"
+      ],
+      "es": [
+        "adiós",
+        "chao"
+      ],
+      "ar": [
+        "مع السلامة",
+        "وداعا"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "tschüs"
+      ],
+      "es": [
+        "chau"
+      ],
+      "ar": [
+        "وداعاً"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Tschüss}}, bis morgen!",
+      "en": "{{Bye}}, see you tomorrow!",
+      "fr": "{{Au revoir}}, à demain !",
+      "es": "{{Adiós}}, ¡hasta mañana!",
+      "ar": "{{مع السلامة}}، أراك غدا!"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_003",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "danke"
+      ],
+      "en": [
+        "thank you",
+        "thanks"
+      ],
+      "fr": [
+        "merci"
+      ],
+      "es": [
+        "gracias"
+      ],
+      "ar": [
+        "شكرا"
+      ]
+    },
+    "acceptedVariants": {
+      "ar": [
+        "شكراً",
+        "شكرًا"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Danke}} für das Geschenk!",
+      "en": "{{Thank you}} for the gift!",
+      "fr": "{{Merci}} pour le cadeau !",
+      "es": "¡{{Gracias}} por el regalo!",
+      "ar": "{{شكرا}} على الهدية!"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "image": "🙏",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_004",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "bitte"
+      ],
+      "en": [
+        "please"
+      ],
+      "fr": [
+        "s'il te plaît",
+        "s'il vous plaît"
+      ],
+      "es": [
+        "por favor"
+      ],
+      "ar": [
+        "من فضلك"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Ein Glas Wasser, {{bitte}}.",
+      "en": "A glass of water, {{please}}.",
+      "fr": "Un verre d'eau, {{s'il te plaît}}.",
+      "es": "Un vaso de agua, {{por favor}}.",
+      "ar": "كأس ماء {{من فضلك}}."
+    },
+    "notes": {
+      "de": "„bitte“ bedeutet hier „please“, nicht „gern geschehen“.",
+      "ar": "Gegenüber einer Frau: من فضلكِ."
+    },
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_005",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "ja"
+      ],
+      "en": [
+        "yes"
+      ],
+      "fr": [
+        "oui"
+      ],
+      "es": [
+        "sí"
+      ],
+      "ar": [
+        "نعم"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Ja}}, ich komme mit.",
+      "en": "{{Yes}}, I am coming too.",
+      "fr": "{{Oui}}, je viens aussi.",
+      "es": "{{Sí}}, yo también voy.",
+      "ar": "{{نعم}}، سآتي معك."
+    },
+    "notes": {
+      "es": "Mit Akzent: „sí“ = ja, „si“ = wenn."
+    },
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "image": "✅",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_006",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "nein"
+      ],
+      "en": [
+        "no"
+      ],
+      "fr": [
+        "non"
+      ],
+      "es": [
+        "no"
+      ],
+      "ar": [
+        "لا"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Nein}}, danke.",
+      "en": "{{No}}, thank you.",
+      "fr": "{{Non}}, merci.",
+      "es": "{{No}}, gracias.",
+      "ar": "{{لا}}، شكرا."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "image": "❌",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_007",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Name"
+      ],
+      "en": [
+        "name"
+      ],
+      "fr": [
+        "nom",
+        "prénom"
+      ],
+      "es": [
+        "nombre"
+      ],
+      "ar": [
+        "اسم"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الاسم"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das ist ein schöner {{Name}}.",
+      "en": "That is a beautiful {{name}}.",
+      "fr": "C'est un beau {{nom}}.",
+      "es": "Es un {{nombre}} bonito.",
+      "ar": "هذا {{اسم}} جميل."
+    },
+    "notes": {
+      "fr": "„prénom“ = Vorname, „nom“ = Name/Nachname."
+    },
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "image": "🏷️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_008",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "gute Nacht"
+      ],
+      "en": [
+        "good night"
+      ],
+      "fr": [
+        "bonne nuit"
+      ],
+      "es": [
+        "buenas noches"
+      ],
+      "ar": [
+        "تصبح على خير",
+        "ليلة سعيدة"
+      ]
+    },
+    "acceptedVariants": {
+      "ar": [
+        "تصبحين على خير"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Gute Nacht}}, schlaf gut!",
+      "en": "{{Good night}}, sleep well!",
+      "fr": "{{Bonne nuit}}, dors bien !",
+      "es": "{{Buenas noches}}, ¡que duermas bien!",
+      "ar": "{{تصبح على خير}}، نم جيدا!"
+    },
+    "notes": {
+      "es": "„buenas noches“ heißt auch „guten Abend“.",
+      "ar": "تصبح على خير (zu einem Mann), تصبحين على خير (zu einer Frau)."
+    },
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "image": "🌙",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "greetings_009",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "Entschuldigung"
+      ],
+      "en": [
+        "excuse me",
+        "sorry"
+      ],
+      "fr": [
+        "pardon",
+        "excuse-moi"
+      ],
+      "es": [
+        "perdón",
+        "disculpa"
+      ],
+      "ar": [
+        "عفوا"
+      ]
+    },
+    "acceptedVariants": {
+      "fr": [
+        "excusez-moi"
+      ],
+      "es": [
+        "disculpe"
+      ],
+      "ar": [
+        "عفواً"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Entschuldigung}}, wo ist der Bahnhof?",
+      "en": "{{Excuse me}}, where is the station?",
+      "fr": "{{Pardon}}, où est la gare ?",
+      "es": "{{Perdón}}, ¿dónde está la estación?",
+      "ar": "{{عفوا}}، أين المحطة؟"
+    },
+    "notes": {
+      "ar": "„عفوا“ heißt auch „gern geschehen“; „آسف“ = es tut mir leid."
+    },
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "greetings_010",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "wie geht's"
+      ],
+      "en": [
+        "how are you"
+      ],
+      "fr": [
+        "comment ça va",
+        "ça va"
+      ],
+      "es": [
+        "qué tal",
+        "cómo estás"
+      ],
+      "ar": [
+        "كيف حالك"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "wie geht es dir",
+        "wie geht es"
+      ],
+      "fr": [
+        "comment vas-tu",
+        "comment allez-vous"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Hallo Sami, {{wie geht's}}?",
+      "en": "Hi Sami, {{how are you}}?",
+      "fr": "Salut Sami, {{comment ça va}} ?",
+      "es": "Hola Sami, ¿{{qué tal}}?",
+      "ar": "مرحبا سامي، {{كيف حالك}}؟"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "greetings_011",
+    "topic": "greetings",
+    "difficulty": "A1",
+    "wordType": "phrase",
+    "translations": {
+      "de": [
+        "willkommen"
+      ],
+      "en": [
+        "welcome"
+      ],
+      "fr": [
+        "bienvenue"
+      ],
+      "es": [
+        "bienvenido"
+      ],
+      "ar": [
+        "أهلا وسهلا",
+        "أهلا"
+      ]
+    },
+    "acceptedVariants": {
+      "es": [
+        "bienvenida",
+        "bienvenidos",
+        "bienvenidas"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Willkommen}} bei uns zu Hause!",
+      "en": "{{Welcome}} to our home!",
+      "fr": "{{Bienvenue}} chez nous !",
+      "es": "¡{{Bienvenido}} a nuestra casa!",
+      "ar": "{{أهلا وسهلا}} بك في بيتنا!"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l01_greetings"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_001",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "numeral",
+    "translations": {
+      "de": [
+        "drei"
+      ],
+      "en": [
+        "three"
+      ],
+      "fr": [
+        "trois"
+      ],
+      "es": [
+        "tres"
+      ],
+      "ar": [
+        "ثلاثة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Ich habe {{drei}} Bücher.",
+      "en": "I have {{three}} books.",
+      "fr": "J'ai {{trois}} livres.",
+      "es": "Tengo {{tres}} libros.",
+      "ar": "عندي {{ثلاثة}} كتب."
+    },
+    "notes": {
+      "ar": "Zahlen 3–10 stehen im Genus entgegengesetzt zum Singular des Nomens: ثلاثة كتب, ثلاث بنات."
+    },
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "3️⃣",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_002",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "numeral",
+    "translations": {
+      "de": [
+        "vier"
+      ],
+      "en": [
+        "four"
+      ],
+      "fr": [
+        "quatre"
+      ],
+      "es": [
+        "cuatro"
+      ],
+      "ar": [
+        "أربعة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Wir haben {{vier}} Stifte.",
+      "en": "We have {{four}} pens.",
+      "fr": "Nous avons {{quatre}} stylos.",
+      "es": "Tenemos {{cuatro}} bolígrafos.",
+      "ar": "عندنا {{أربعة}} أقلام."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "4️⃣",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_003",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "numeral",
+    "translations": {
+      "de": [
+        "fünf"
+      ],
+      "en": [
+        "five"
+      ],
+      "fr": [
+        "cinq"
+      ],
+      "es": [
+        "cinco"
+      ],
+      "ar": [
+        "خمسة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Ich habe {{fünf}} Freunde in Berlin.",
+      "en": "I have {{five}} friends in Berlin.",
+      "fr": "J'ai {{cinq}} amis à Berlin.",
+      "es": "Tengo {{cinco}} amigos en Berlín.",
+      "ar": "عندي {{خمسة}} أصدقاء في برلين."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "5️⃣",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_004",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "numeral",
+    "translations": {
+      "de": [
+        "sieben"
+      ],
+      "en": [
+        "seven"
+      ],
+      "fr": [
+        "sept"
+      ],
+      "es": [
+        "siete"
+      ],
+      "ar": [
+        "سبعة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Eine Woche hat {{sieben}} Tage.",
+      "en": "A week has {{seven}} days.",
+      "fr": "Une semaine a {{sept}} jours.",
+      "es": "Una semana tiene {{siete}} días.",
+      "ar": "في الأسبوع {{سبعة}} أيام."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "7️⃣",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_005",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "numeral",
+    "translations": {
+      "de": [
+        "zehn"
+      ],
+      "en": [
+        "ten"
+      ],
+      "fr": [
+        "dix"
+      ],
+      "es": [
+        "diez"
+      ],
+      "ar": [
+        "عشرة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Der Kurs hat {{zehn}} Lektionen.",
+      "en": "The course has {{ten}} lessons.",
+      "fr": "Le cours a {{dix}} leçons.",
+      "es": "El curso tiene {{diez}} lecciones.",
+      "ar": "في الدورة {{عشرة}} دروس."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "🔟",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_006",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Stunde"
+      ],
+      "en": [
+        "hour"
+      ],
+      "fr": [
+        "heure"
+      ],
+      "es": [
+        "hora"
+      ],
+      "ar": [
+        "ساعة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الساعة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der Film dauert eine {{Stunde}}.",
+      "en": "The film lasts one {{hour}}.",
+      "fr": "Le film dure une {{heure}}.",
+      "es": "La película dura una {{hora}}.",
+      "ar": "يستمر الفيلم {{ساعة}} واحدة."
+    },
+    "notes": {
+      "ar": "„ساعة“ bedeutet auch „Uhr“."
+    },
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "⏰",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_007",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Minute"
+      ],
+      "en": [
+        "minute"
+      ],
+      "fr": [
+        "minute"
+      ],
+      "es": [
+        "minuto"
+      ],
+      "ar": [
+        "دقيقة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الدقيقة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Warte eine {{Minute}}!",
+      "en": "Wait a {{minute}}!",
+      "fr": "Attends une {{minute}} !",
+      "es": "¡Espera un {{minuto}}!",
+      "ar": "انتظر {{دقيقة}}!"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "⏱️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_008",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tag"
+      ],
+      "en": [
+        "day"
+      ],
+      "fr": [
+        "jour"
+      ],
+      "es": [
+        "día"
+      ],
+      "ar": [
+        "يوم"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "اليوم"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ein {{Tag}} hat vierundzwanzig Stunden.",
+      "en": "A {{day}} has twenty-four hours.",
+      "fr": "Un {{jour}} a vingt-quatre heures.",
+      "es": "Un {{día}} tiene veinticuatro horas.",
+      "ar": "يتكون كل {{يوم}} من أربع وعشرين ساعة."
+    },
+    "notes": {
+      "es": "„día“ ist maskulin, obwohl es auf -a endet."
+    },
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "image": "📅",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_009",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Woche"
+      ],
+      "en": [
+        "week"
+      ],
+      "fr": [
+        "semaine"
+      ],
+      "es": [
+        "semana"
+      ],
+      "ar": [
+        "أسبوع"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الأسبوع"
+      }
+    },
+    "exampleSentences": {
+      "de": "In einer {{Woche}} habe ich Ferien.",
+      "en": "In one {{week}} I have holidays.",
+      "fr": "Dans une {{semaine}}, je suis en vacances.",
+      "es": "Dentro de una {{semana}} tengo vacaciones.",
+      "ar": "بعد {{أسبوع}} عندي عطلة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_010",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Jahr"
+      ],
+      "en": [
+        "year"
+      ],
+      "fr": [
+        "année",
+        "an"
+      ],
+      "es": [
+        "año"
+      ],
+      "ar": [
+        "سنة",
+        "عام"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "السنة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ein {{Jahr}} hat zwölf Monate.",
+      "en": "A {{year}} has twelve months.",
+      "fr": "Une {{année}} a douze mois.",
+      "es": "Un {{año}} tiene doce meses.",
+      "ar": "في {{السنة}} اثنا عشر شهرا."
+    },
+    "notes": {
+      "es": "Ohne Tilde („ano“) entsteht ein anderes Wort – die Tilde ist wichtig.",
+      "fr": "„an“ (m) beim Zählen, „année“ (f) für die Dauer."
+    },
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_011",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "adverb",
+    "translations": {
+      "de": [
+        "heute"
+      ],
+      "en": [
+        "today"
+      ],
+      "fr": [
+        "aujourd'hui"
+      ],
+      "es": [
+        "hoy"
+      ],
+      "ar": [
+        "اليوم"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Heute}} ist Montag.",
+      "en": "{{Today}} is Monday.",
+      "fr": "{{Aujourd'hui}}, c'est lundi.",
+      "es": "{{Hoy}} es lunes.",
+      "ar": "{{اليوم}} يوم الاثنين."
+    },
+    "notes": {
+      "ar": "„اليوم“ bedeutet auch „der Tag“."
+    },
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "numbers_012",
+    "topic": "numbers",
+    "difficulty": "A1",
+    "wordType": "adverb",
+    "translations": {
+      "de": [
+        "morgen"
+      ],
+      "en": [
+        "tomorrow"
+      ],
+      "fr": [
+        "demain"
+      ],
+      "es": [
+        "mañana"
+      ],
+      "ar": [
+        "غدا"
+      ]
+    },
+    "acceptedVariants": {
+      "ar": [
+        "غداً",
+        "غدًا"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "{{Morgen}} habe ich keine Schule.",
+      "en": "{{Tomorrow}} I have no school.",
+      "fr": "{{Demain}}, je n'ai pas école.",
+      "es": "{{Mañana}} no tengo clase.",
+      "ar": "{{غدا}} ليس عندي مدرسة."
+    },
+    "notes": {
+      "de": "Klein geschrieben = „tomorrow“; „der Morgen“ = Vormittag.",
+      "es": "„mañana“ heißt auch „Morgen (Vormittag)“."
+    },
+    "lessonIds": [
+      "l02_numbers_time"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_001",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Mutter"
+      ],
+      "en": [
+        "mother",
+        "mum",
+        "mom"
+      ],
+      "fr": [
+        "mère"
+      ],
+      "es": [
+        "madre"
+      ],
+      "ar": [
+        "أم"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Mama"
+      ],
+      "fr": [
+        "maman"
+      ],
+      "es": [
+        "mamá"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الأم"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das ist die {{Mutter}} meines Freundes.",
+      "en": "This is my friend's {{mother}}.",
+      "fr": "C'est la {{mère}} de mon ami.",
+      "es": "Es la {{madre}} de mi amigo.",
+      "ar": "هذه {{أم}} صديقي."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_002",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Vater"
+      ],
+      "en": [
+        "father",
+        "dad"
+      ],
+      "fr": [
+        "père"
+      ],
+      "es": [
+        "padre"
+      ],
+      "ar": [
+        "أب"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Papa"
+      ],
+      "fr": [
+        "papa"
+      ],
+      "es": [
+        "papá"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الأب"
+      }
+    },
+    "exampleSentences": {
+      "de": "Er ist {{Vater}} von drei Kindern.",
+      "en": "He is the {{father}} of three children.",
+      "fr": "Il est le {{père}} de trois enfants.",
+      "es": "Es {{padre}} de tres hijos.",
+      "ar": "هو {{أب}} لثلاثة أطفال."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_003",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Bruder"
+      ],
+      "en": [
+        "brother"
+      ],
+      "fr": [
+        "frère"
+      ],
+      "es": [
+        "hermano"
+      ],
+      "ar": [
+        "أخ"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الأخ"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich habe einen {{Bruder}}.",
+      "en": "I have a {{brother}}.",
+      "fr": "J'ai un {{frère}}.",
+      "es": "Tengo un {{hermano}}.",
+      "ar": "لي {{أخ}} واحد."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_004",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Schwester"
+      ],
+      "en": [
+        "sister"
+      ],
+      "fr": [
+        "sœur"
+      ],
+      "es": [
+        "hermana"
+      ],
+      "ar": [
+        "أخت"
+      ]
+    },
+    "acceptedVariants": {
+      "fr": [
+        "soeur"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الأخت"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich habe eine {{Schwester}}.",
+      "en": "I have a {{sister}}.",
+      "fr": "J'ai une {{sœur}}.",
+      "es": "Tengo una {{hermana}}.",
+      "ar": "لي {{أخت}} واحدة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_005",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Kind"
+      ],
+      "en": [
+        "child",
+        "kid"
+      ],
+      "fr": [
+        "enfant"
+      ],
+      "es": [
+        "niño"
+      ],
+      "ar": [
+        "طفل"
+      ]
+    },
+    "acceptedVariants": {
+      "es": [
+        "niña"
+      ],
+      "ar": [
+        "طفلة"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "mf",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الطفل"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Kind}} spielt im Garten.",
+      "en": "The {{child}} is playing in the garden.",
+      "fr": "L'{{enfant}} joue dans le jardin.",
+      "es": "El {{niño}} juega en el jardín.",
+      "ar": "{{الطفل}} يلعب في الحديقة."
+    },
+    "notes": {
+      "es": "„niño“ = Kind allgemein, „hijo“ = Sohn."
+    },
+    "lessonIds": [
+      "l03_family"
+    ],
+    "image": "🧒",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_006",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Großmutter",
+        "Oma"
+      ],
+      "en": [
+        "grandmother",
+        "grandma"
+      ],
+      "fr": [
+        "grand-mère"
+      ],
+      "es": [
+        "abuela"
+      ],
+      "ar": [
+        "جدة"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Grossmutter"
+      ],
+      "fr": [
+        "mamie"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الجدة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das ist die {{Großmutter}} von Sami.",
+      "en": "This is Sami's {{grandmother}}.",
+      "fr": "C'est la {{grand-mère}} de Sami.",
+      "es": "Es la {{abuela}} de Sami.",
+      "ar": "هذه {{جدة}} سامي."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "image": "👵",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_007",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Großvater",
+        "Opa"
+      ],
+      "en": [
+        "grandfather",
+        "grandpa"
+      ],
+      "fr": [
+        "grand-père"
+      ],
+      "es": [
+        "abuelo"
+      ],
+      "ar": [
+        "جد"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Grossvater"
+      ],
+      "fr": [
+        "papi",
+        "papy"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الجد"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das ist der {{Großvater}} von Sami.",
+      "en": "This is Sami's {{grandfather}}.",
+      "fr": "C'est le {{grand-père}} de Sami.",
+      "es": "Es el {{abuelo}} de Sami.",
+      "ar": "هذا {{جد}} سامي."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "image": "👴",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_008",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Freund"
+      ],
+      "en": [
+        "friend"
+      ],
+      "fr": [
+        "ami"
+      ],
+      "es": [
+        "amigo"
+      ],
+      "ar": [
+        "صديق"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Freundin"
+      ],
+      "fr": [
+        "amie"
+      ],
+      "es": [
+        "amiga"
+      ],
+      "ar": [
+        "صديقة"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الصديق"
+      }
+    },
+    "exampleSentences": {
+      "de": "Sami ist ein guter {{Freund}}.",
+      "en": "Sami is a good {{friend}}.",
+      "fr": "Sami est un bon {{ami}}.",
+      "es": "Sami es un buen {{amigo}}.",
+      "ar": "سامي {{صديق}} جيد."
+    },
+    "notes": {
+      "de": "„Freund“ kann auch „fester Freund“ (boyfriend) bedeuten."
+    },
+    "lessonIds": [
+      "l03_family"
+    ],
+    "image": "🤝",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_009",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Familie"
+      ],
+      "en": [
+        "family"
+      ],
+      "fr": [
+        "famille"
+      ],
+      "es": [
+        "familia"
+      ],
+      "ar": [
+        "عائلة",
+        "أسرة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "العائلة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Familie}} ist groß.",
+      "en": "The {{family}} is big.",
+      "fr": "La {{famille}} est grande.",
+      "es": "La {{familia}} es grande.",
+      "ar": "{{العائلة}} كبيرة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "image": "👪",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_010",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Eltern"
+      ],
+      "en": [
+        "parents"
+      ],
+      "fr": [
+        "parents"
+      ],
+      "es": [
+        "padres"
+      ],
+      "ar": [
+        "والدان"
+      ]
+    },
+    "acceptedVariants": {
+      "ar": [
+        "والدين",
+        "الوالدين"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "pl",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "mpl",
+        "article": "les"
+      },
+      "es": {
+        "gender": "mpl",
+        "article": "los"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الوالدان"
+      }
+    },
+    "exampleSentences": {
+      "de": "Meine {{Eltern}} arbeiten viel.",
+      "en": "My {{parents}} work a lot.",
+      "fr": "Mes {{parents}} travaillent beaucoup.",
+      "es": "Mis {{padres}} trabajan mucho.",
+      "ar": "يعمل {{الوالدان}} كثيرا."
+    },
+    "notes": {
+      "es": "„padres“ heißt auch „Väter“.",
+      "ar": "Dualform; im Akkusativ/Genitiv: والدين."
+    },
+    "lessonIds": [
+      "l03_family"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "family_011",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Sohn"
+      ],
+      "en": [
+        "son"
+      ],
+      "fr": [
+        "fils"
+      ],
+      "es": [
+        "hijo"
+      ],
+      "ar": [
+        "ابن"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الابن"
+      }
+    },
+    "exampleSentences": {
+      "de": "Sie hat einen {{Sohn}}.",
+      "en": "She has a {{son}}.",
+      "fr": "Elle a un {{fils}}.",
+      "es": "Ella tiene un {{hijo}}.",
+      "ar": "عندها {{ابن}} واحد."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l03_family"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "family_012",
+    "topic": "family",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tochter"
+      ],
+      "en": [
+        "daughter"
+      ],
+      "fr": [
+        "fille"
+      ],
+      "es": [
+        "hija"
+      ],
+      "ar": [
+        "ابنة",
+        "بنت"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الابنة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Er hat eine {{Tochter}}.",
+      "en": "He has a {{daughter}}.",
+      "fr": "Il a une {{fille}}.",
+      "es": "Él tiene una {{hija}}.",
+      "ar": "عنده {{ابنة}} واحدة."
+    },
+    "notes": {
+      "fr": "„fille“ heißt auch „Mädchen“."
+    },
+    "lessonIds": [
+      "l03_family"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_001",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Apfel"
+      ],
+      "en": [
+        "apple"
+      ],
+      "fr": [
+        "pomme"
+      ],
+      "es": [
+        "manzana"
+      ],
+      "ar": [
+        "تفاحة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "التفاحة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich esse einen {{Apfel}}.",
+      "en": "I eat an {{apple}}.",
+      "fr": "Je mange une {{pomme}}.",
+      "es": "Como una {{manzana}}.",
+      "ar": "آكل {{تفاحة}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🍎",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_002",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Brot"
+      ],
+      "en": [
+        "bread"
+      ],
+      "fr": [
+        "pain"
+      ],
+      "es": [
+        "pan"
+      ],
+      "ar": [
+        "خبز"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الخبز"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Brot}} ist frisch.",
+      "en": "The {{bread}} is fresh.",
+      "fr": "Le {{pain}} est frais.",
+      "es": "El {{pan}} está fresco.",
+      "ar": "{{الخبز}} طازج."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🍞",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_003",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Wasser"
+      ],
+      "en": [
+        "water"
+      ],
+      "fr": [
+        "eau"
+      ],
+      "es": [
+        "agua"
+      ],
+      "ar": [
+        "ماء"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "f",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الماء"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich trinke {{Wasser}}.",
+      "en": "I drink {{water}}.",
+      "fr": "Je bois de l'{{eau}}.",
+      "es": "Bebo {{agua}}.",
+      "ar": "أشرب {{الماء}}."
+    },
+    "notes": {
+      "es": "Feminin, aber „el agua“ (betontes a-)."
+    },
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "💧",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_004",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Milch"
+      ],
+      "en": [
+        "milk"
+      ],
+      "fr": [
+        "lait"
+      ],
+      "es": [
+        "leche"
+      ],
+      "ar": [
+        "حليب"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الحليب"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Milch}} ist kalt.",
+      "en": "The {{milk}} is cold.",
+      "fr": "Le {{lait}} est froid.",
+      "es": "La {{leche}} está fría.",
+      "ar": "{{الحليب}} بارد."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🥛",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_005",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Käse"
+      ],
+      "en": [
+        "cheese"
+      ],
+      "fr": [
+        "fromage"
+      ],
+      "es": [
+        "queso"
+      ],
+      "ar": [
+        "جبن",
+        "جبنة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الجبن"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Käse}} kommt aus Frankreich.",
+      "en": "The {{cheese}} comes from France.",
+      "fr": "Le {{fromage}} vient de France.",
+      "es": "El {{queso}} viene de Francia.",
+      "ar": "{{الجبن}} من فرنسا."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🧀",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_006",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Ei"
+      ],
+      "en": [
+        "egg"
+      ],
+      "fr": [
+        "œuf"
+      ],
+      "es": [
+        "huevo"
+      ],
+      "ar": [
+        "بيضة"
+      ]
+    },
+    "acceptedVariants": {
+      "fr": [
+        "oeuf"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "البيضة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich koche ein {{Ei}}.",
+      "en": "I am boiling an {{egg}}.",
+      "fr": "Je fais cuire un {{œuf}}.",
+      "es": "Cocino un {{huevo}}.",
+      "ar": "أسلق {{بيضة}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🥚",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_007",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Reis"
+      ],
+      "en": [
+        "rice"
+      ],
+      "fr": [
+        "riz"
+      ],
+      "es": [
+        "arroz"
+      ],
+      "ar": [
+        "أرز",
+        "رز"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الأرز"
+      }
+    },
+    "exampleSentences": {
+      "de": "Wir essen heute {{Reis}}.",
+      "en": "We are eating {{rice}} today.",
+      "fr": "Nous mangeons du {{riz}} aujourd'hui.",
+      "es": "Hoy comemos {{arroz}}.",
+      "ar": "نأكل {{الأرز}} اليوم."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🍚",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_008",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Fisch"
+      ],
+      "en": [
+        "fish"
+      ],
+      "fr": [
+        "poisson"
+      ],
+      "es": [
+        "pescado"
+      ],
+      "ar": [
+        "سمك"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "السمك"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Fisch}} ist lecker.",
+      "en": "The {{fish}} is delicious.",
+      "fr": "Le {{poisson}} est délicieux.",
+      "es": "El {{pescado}} está rico.",
+      "ar": "{{السمك}} لذيذ."
+    },
+    "notes": {
+      "es": "„pescado“ = Fisch als Speise, „pez“ = lebender Fisch.",
+      "fr": "Nicht verwechseln: „poison“ = Gift."
+    },
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🐟",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "food_009",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Kaffee"
+      ],
+      "en": [
+        "coffee"
+      ],
+      "fr": [
+        "café"
+      ],
+      "es": [
+        "café"
+      ],
+      "ar": [
+        "قهوة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "القهوة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Mein Vater trinkt {{Kaffee}}.",
+      "en": "My father drinks {{coffee}}.",
+      "fr": "Mon père boit du {{café}}.",
+      "es": "Mi padre bebe {{café}}.",
+      "ar": "أبي يشرب {{القهوة}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "☕",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_010",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tee"
+      ],
+      "en": [
+        "tea"
+      ],
+      "fr": [
+        "thé"
+      ],
+      "es": [
+        "té"
+      ],
+      "ar": [
+        "شاي"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الشاي"
+      }
+    },
+    "exampleSentences": {
+      "de": "Möchtest du {{Tee}}?",
+      "en": "Would you like {{tea}}?",
+      "fr": "Tu veux du {{thé}} ?",
+      "es": "¿Quieres {{té}}?",
+      "ar": "هل تريد {{الشاي}}؟"
+    },
+    "notes": {
+      "es": "Mit Akzent: „té“ = Tee, „te“ = dich/dir."
+    },
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🍵",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_011",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Suppe"
+      ],
+      "en": [
+        "soup"
+      ],
+      "fr": [
+        "soupe"
+      ],
+      "es": [
+        "sopa"
+      ],
+      "ar": [
+        "حساء",
+        "شوربة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الحساء"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Suppe}} ist heiß.",
+      "en": "The {{soup}} is hot.",
+      "fr": "La {{soupe}} est chaude.",
+      "es": "La {{sopa}} está caliente.",
+      "ar": "{{الحساء}} ساخن."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🍲",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "food_012",
+    "topic": "food",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Banane"
+      ],
+      "en": [
+        "banana"
+      ],
+      "fr": [
+        "banane"
+      ],
+      "es": [
+        "plátano",
+        "banana"
+      ],
+      "ar": [
+        "موزة"
+      ]
+    },
+    "acceptedVariants": {
+      "ar": [
+        "موز"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الموزة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Banane}} ist gelb.",
+      "en": "The {{banana}} is yellow.",
+      "fr": "La {{banane}} est jaune.",
+      "es": "El {{plátano}} es amarillo.",
+      "ar": "{{الموزة}} صفراء."
+    },
+    "notes": {
+      "es": "Spanien: „plátano“; Teile Lateinamerikas: „banana“.",
+      "ar": "„موز“ = Bananen (Sammelbegriff), „موزة“ = eine Banane."
+    },
+    "lessonIds": [
+      "l04_food"
+    ],
+    "image": "🍌",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "school_001",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Buch"
+      ],
+      "en": [
+        "book"
+      ],
+      "fr": [
+        "livre"
+      ],
+      "es": [
+        "libro"
+      ],
+      "ar": [
+        "كتاب"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الكتاب"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Buch}} ist spannend.",
+      "en": "The {{book}} is exciting.",
+      "fr": "Le {{livre}} est passionnant.",
+      "es": "El {{libro}} es emocionante.",
+      "ar": "{{الكتاب}} ممتع."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "📖",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_002",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Heft"
+      ],
+      "en": [
+        "notebook",
+        "exercise book"
+      ],
+      "fr": [
+        "cahier"
+      ],
+      "es": [
+        "cuaderno"
+      ],
+      "ar": [
+        "دفتر"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الدفتر"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich schreibe in das {{Heft}}.",
+      "en": "I write in the {{notebook}}.",
+      "fr": "J'écris dans le {{cahier}}.",
+      "es": "Escribo en el {{cuaderno}}.",
+      "ar": "أكتب في {{الدفتر}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "📓",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_003",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Stift"
+      ],
+      "en": [
+        "pen"
+      ],
+      "fr": [
+        "stylo"
+      ],
+      "es": [
+        "bolígrafo",
+        "boli"
+      ],
+      "ar": [
+        "قلم"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Kuli",
+        "Kugelschreiber"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "القلم"
+      }
+    },
+    "exampleSentences": {
+      "de": "Hast du einen {{Stift}}?",
+      "en": "Do you have a {{pen}}?",
+      "fr": "Tu as un {{stylo}} ?",
+      "es": "¿Tienes un {{bolígrafo}}?",
+      "ar": "هل عندك {{قلم}}؟"
+    },
+    "notes": {
+      "de": "„Stift“ ist ein Oberbegriff (auch Bleistift)."
+    },
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "🖊️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "school_004",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Lehrer"
+      ],
+      "en": [
+        "teacher"
+      ],
+      "fr": [
+        "professeur",
+        "enseignant"
+      ],
+      "es": [
+        "profesor",
+        "maestro"
+      ],
+      "ar": [
+        "معلم",
+        "مدرس"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Lehrerin"
+      ],
+      "fr": [
+        "professeure",
+        "enseignante",
+        "prof"
+      ],
+      "es": [
+        "profesora",
+        "maestra"
+      ],
+      "ar": [
+        "معلمة"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "المعلم"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Lehrer}} erklärt die Aufgabe.",
+      "en": "The {{teacher}} explains the task.",
+      "fr": "Le {{professeur}} explique l'exercice.",
+      "es": "El {{profesor}} explica la tarea.",
+      "ar": "{{المعلم}} يشرح التمرين."
+    },
+    "notes": {
+      "de": "Weibliche Form: „die Lehrerin“."
+    },
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "🧑‍🏫",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_005",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Schule"
+      ],
+      "en": [
+        "school"
+      ],
+      "fr": [
+        "école"
+      ],
+      "es": [
+        "escuela"
+      ],
+      "ar": [
+        "مدرسة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "المدرسة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Schule}} beginnt um acht Uhr.",
+      "en": "{{School}} starts at eight o'clock.",
+      "fr": "L'{{école}} commence à huit heures.",
+      "es": "La {{escuela}} empieza a las ocho.",
+      "ar": "تبدأ {{المدرسة}} في الساعة الثامنة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "🏫",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_006",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Hausaufgaben"
+      ],
+      "en": [
+        "homework"
+      ],
+      "fr": [
+        "devoirs"
+      ],
+      "es": [
+        "deberes",
+        "tarea"
+      ],
+      "ar": [
+        "واجب",
+        "واجبات"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Hausaufgabe"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "pl",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "mpl",
+        "article": "les"
+      },
+      "es": {
+        "gender": "mpl",
+        "article": "los"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الواجب"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich mache meine {{Hausaufgaben}}.",
+      "en": "I am doing my {{homework}}.",
+      "fr": "Je fais mes {{devoirs}}.",
+      "es": "Hago los {{deberes}}.",
+      "ar": "أقوم بحل {{الواجب}}."
+    },
+    "notes": {
+      "es": "Spanien: „deberes“; Lateinamerika: „tarea“."
+    },
+    "lessonIds": [
+      "l05_school"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "school_007",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Klasse"
+      ],
+      "en": [
+        "class"
+      ],
+      "fr": [
+        "classe"
+      ],
+      "es": [
+        "clase"
+      ],
+      "ar": [
+        "صف",
+        "فصل"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الصف"
+      }
+    },
+    "exampleSentences": {
+      "de": "Unsere {{Klasse}} macht einen Ausflug.",
+      "en": "Our {{class}} is going on a trip.",
+      "fr": "Notre {{classe}} fait une sortie.",
+      "es": "Nuestra {{clase}} va de excursión.",
+      "ar": "يقوم {{الصف}} برحلة."
+    },
+    "notes": {
+      "es": "„clase“ heißt auch „Unterrichtsstunde“."
+    },
+    "lessonIds": [
+      "l05_school"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_008",
+    "topic": "school",
+    "difficulty": "A2",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Prüfung",
+        "Test"
+      ],
+      "en": [
+        "exam",
+        "test"
+      ],
+      "fr": [
+        "examen",
+        "contrôle"
+      ],
+      "es": [
+        "examen"
+      ],
+      "ar": [
+        "امتحان",
+        "اختبار"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Pruefung"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الامتحان"
+      }
+    },
+    "exampleSentences": {
+      "de": "Morgen schreibe ich eine {{Prüfung}}.",
+      "en": "Tomorrow I have an {{exam}}.",
+      "fr": "Demain, j'ai un {{examen}}.",
+      "es": "Mañana tengo un {{examen}}.",
+      "ar": "غدا عندي {{امتحان}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "📝",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_009",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tafel"
+      ],
+      "en": [
+        "board",
+        "blackboard"
+      ],
+      "fr": [
+        "tableau"
+      ],
+      "es": [
+        "pizarra"
+      ],
+      "ar": [
+        "سبورة"
+      ]
+    },
+    "acceptedVariants": {
+      "es": [
+        "pizarrón"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "السبورة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die Lehrerin schreibt an die {{Tafel}}.",
+      "en": "The teacher writes on the {{board}}.",
+      "fr": "La professeure écrit au {{tableau}}.",
+      "es": "La profesora escribe en la {{pizarra}}.",
+      "ar": "تكتب المعلمة على {{السبورة}}."
+    },
+    "notes": {
+      "fr": "„tableau“ heißt auch „Gemälde“ oder „Tabelle“."
+    },
+    "lessonIds": [
+      "l05_school"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_010",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Frage"
+      ],
+      "en": [
+        "question"
+      ],
+      "fr": [
+        "question"
+      ],
+      "es": [
+        "pregunta"
+      ],
+      "ar": [
+        "سؤال"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "السؤال"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich habe eine {{Frage}}.",
+      "en": "I have a {{question}}.",
+      "fr": "J'ai une {{question}}.",
+      "es": "Tengo una {{pregunta}}.",
+      "ar": "عندي {{سؤال}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "❓",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_011",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Antwort"
+      ],
+      "en": [
+        "answer"
+      ],
+      "fr": [
+        "réponse"
+      ],
+      "es": [
+        "respuesta"
+      ],
+      "ar": [
+        "جواب",
+        "إجابة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الجواب"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Antwort}} ist richtig.",
+      "en": "The {{answer}} is correct.",
+      "fr": "La {{réponse}} est juste.",
+      "es": "La {{respuesta}} es correcta.",
+      "ar": "{{الجواب}} صحيح."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l05_school"
+    ],
+    "image": "💬",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "school_012",
+    "topic": "school",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Pause"
+      ],
+      "en": [
+        "break"
+      ],
+      "fr": [
+        "récréation",
+        "pause"
+      ],
+      "es": [
+        "recreo"
+      ],
+      "ar": [
+        "استراحة"
+      ]
+    },
+    "acceptedVariants": {
+      "fr": [
+        "récré"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الاستراحة"
+      }
+    },
+    "exampleSentences": {
+      "de": "In der {{Pause}} spielen wir Fußball.",
+      "en": "During the {{break}} we play football.",
+      "fr": "Pendant la {{récréation}}, nous jouons au foot.",
+      "es": "En el {{recreo}} jugamos al fútbol.",
+      "ar": "في {{الاستراحة}} نلعب كرة القدم."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l05_school"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_001",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Musik"
+      ],
+      "en": [
+        "music"
+      ],
+      "fr": [
+        "musique"
+      ],
+      "es": [
+        "música"
+      ],
+      "ar": [
+        "موسيقى"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الموسيقى"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich höre gern {{Musik}}.",
+      "en": "I like listening to {{music}}.",
+      "fr": "J'aime écouter de la {{musique}}.",
+      "es": "Me gusta escuchar {{música}}.",
+      "ar": "أحب الاستماع إلى {{الموسيقى}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🎵",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_002",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Fußball"
+      ],
+      "en": [
+        "football",
+        "soccer"
+      ],
+      "fr": [
+        "football",
+        "foot"
+      ],
+      "es": [
+        "fútbol"
+      ],
+      "ar": [
+        "كرة القدم"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Fussball"
+      ],
+      "es": [
+        "futbol"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "كرة القدم"
+      }
+    },
+    "exampleSentences": {
+      "de": "{{Fußball}} ist mein Lieblingssport.",
+      "en": "{{Football}} is my favourite sport.",
+      "fr": "Le {{football}} est mon sport préféré.",
+      "es": "El {{fútbol}} es mi deporte favorito.",
+      "ar": "{{كرة القدم}} رياضتي المفضلة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "⚽",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_003",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Film"
+      ],
+      "en": [
+        "film",
+        "movie"
+      ],
+      "fr": [
+        "film"
+      ],
+      "es": [
+        "película"
+      ],
+      "ar": [
+        "فيلم"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الفيلم"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Film}} war lustig.",
+      "en": "The {{film}} was funny.",
+      "fr": "Le {{film}} était drôle.",
+      "es": "La {{película}} fue divertida.",
+      "ar": "كان {{الفيلم}} مضحكا."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🎬",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_004",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Spiel"
+      ],
+      "en": [
+        "game"
+      ],
+      "fr": [
+        "jeu"
+      ],
+      "es": [
+        "juego"
+      ],
+      "ar": [
+        "لعبة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "اللعبة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Spiel}} macht Spaß.",
+      "en": "The {{game}} is fun.",
+      "fr": "Le {{jeu}} est amusant.",
+      "es": "El {{juego}} es divertido.",
+      "ar": "{{اللعبة}} ممتعة."
+    },
+    "notes": {
+      "de": "„Spiel“ heißt auch „Match“ (Sport); dann es: „partido“."
+    },
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🎮",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_005",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Schwimmen"
+      ],
+      "en": [
+        "swimming"
+      ],
+      "fr": [
+        "natation"
+      ],
+      "es": [
+        "natación"
+      ],
+      "ar": [
+        "سباحة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "السباحة"
+      }
+    },
+    "exampleSentences": {
+      "de": "{{Schwimmen}} ist gesund.",
+      "en": "{{Swimming}} is healthy.",
+      "fr": "La {{natation}}, c'est bon pour la santé.",
+      "es": "La {{natación}} es sana.",
+      "ar": "{{السباحة}} مفيدة للصحة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🏊",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_006",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tanzen"
+      ],
+      "en": [
+        "dancing",
+        "dance"
+      ],
+      "fr": [
+        "danse"
+      ],
+      "es": [
+        "baile",
+        "danza"
+      ],
+      "ar": [
+        "رقص"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الرقص"
+      }
+    },
+    "exampleSentences": {
+      "de": "{{Tanzen}} macht mir Spaß.",
+      "en": "I enjoy {{dancing}}.",
+      "fr": "J'aime la {{danse}}.",
+      "es": "Me gusta el {{baile}}.",
+      "ar": "أحب {{الرقص}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "💃",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_007",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Gitarre"
+      ],
+      "en": [
+        "guitar"
+      ],
+      "fr": [
+        "guitare"
+      ],
+      "es": [
+        "guitarra"
+      ],
+      "ar": [
+        "غيتار",
+        "جيتار"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الغيتار"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich spiele {{Gitarre}}.",
+      "en": "I play the {{guitar}}.",
+      "fr": "Je joue de la {{guitare}}.",
+      "es": "Toco la {{guitarra}}.",
+      "ar": "أعزف على {{الغيتار}}."
+    },
+    "notes": {
+      "ar": "Lehnwort mit regional unterschiedlicher Schreibung."
+    },
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🎸",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "hobbies_008",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Lesen"
+      ],
+      "en": [
+        "reading"
+      ],
+      "fr": [
+        "lecture"
+      ],
+      "es": [
+        "lectura"
+      ],
+      "ar": [
+        "قراءة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "القراءة"
+      }
+    },
+    "exampleSentences": {
+      "de": "{{Lesen}} ist mein Hobby.",
+      "en": "{{Reading}} is my hobby.",
+      "fr": "La {{lecture}} est mon passe-temps.",
+      "es": "La {{lectura}} es mi pasatiempo.",
+      "ar": "{{القراءة}} هوايتي."
+    },
+    "notes": {
+      "fr": "Falscher Freund: frz. „lecture“ = Lesen, nicht engl. „lecture“ (Vorlesung)."
+    },
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "📚",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_009",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Zeichnen"
+      ],
+      "en": [
+        "drawing"
+      ],
+      "fr": [
+        "dessin"
+      ],
+      "es": [
+        "dibujo"
+      ],
+      "ar": [
+        "رسم"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الرسم"
+      }
+    },
+    "exampleSentences": {
+      "de": "{{Zeichnen}} entspannt mich.",
+      "en": "{{Drawing}} relaxes me.",
+      "fr": "Le {{dessin}} me détend.",
+      "es": "El {{dibujo}} me relaja.",
+      "ar": "{{الرسم}} يريحني."
+    },
+    "notes": {
+      "ar": "„رسم“ umfasst Zeichnen und Malen."
+    },
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🎨",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_010",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Sport"
+      ],
+      "en": [
+        "sport"
+      ],
+      "fr": [
+        "sport"
+      ],
+      "es": [
+        "deporte"
+      ],
+      "ar": [
+        "رياضة"
+      ]
+    },
+    "acceptedVariants": {
+      "en": [
+        "sports"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الرياضة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich mache jeden Tag {{Sport}}.",
+      "en": "I do {{sport}} every day.",
+      "fr": "Je fais du {{sport}} tous les jours.",
+      "es": "Hago {{deporte}} todos los días.",
+      "ar": "أمارس {{الرياضة}} كل يوم."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🏃",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_011",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Freizeit"
+      ],
+      "en": [
+        "free time",
+        "leisure"
+      ],
+      "fr": [
+        "temps libre",
+        "loisirs"
+      ],
+      "es": [
+        "tiempo libre"
+      ],
+      "ar": [
+        "وقت الفراغ"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "وقت الفراغ"
+      }
+    },
+    "exampleSentences": {
+      "de": "In meiner {{Freizeit}} lese ich.",
+      "en": "In my {{free time}} I read.",
+      "fr": "Pendant mon {{temps libre}}, je lis.",
+      "es": "En mi {{tiempo libre}} leo.",
+      "ar": "في {{وقت الفراغ}} أقرأ."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "hobbies_012",
+    "topic": "hobbies",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Konzert"
+      ],
+      "en": [
+        "concert"
+      ],
+      "fr": [
+        "concert"
+      ],
+      "es": [
+        "concierto"
+      ],
+      "ar": [
+        "حفلة موسيقية",
+        "حفل موسيقي"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الحفلة الموسيقية"
+      }
+    },
+    "exampleSentences": {
+      "de": "Heute Abend gehen wir ins {{Konzert}}.",
+      "en": "Tonight we are going to a {{concert}}.",
+      "fr": "Ce soir, nous allons au {{concert}}.",
+      "es": "Esta noche vamos a un {{concierto}}.",
+      "ar": "الليلة نذهب إلى {{حفلة موسيقية}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l06_hobbies"
+    ],
+    "image": "🎤",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "travel_001",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Zug"
+      ],
+      "en": [
+        "train"
+      ],
+      "fr": [
+        "train"
+      ],
+      "es": [
+        "tren"
+      ],
+      "ar": [
+        "قطار"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "القطار"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Zug}} hat Verspätung.",
+      "en": "The {{train}} is late.",
+      "fr": "Le {{train}} est en retard.",
+      "es": "El {{tren}} llega tarde.",
+      "ar": "{{القطار}} متأخر."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🚆",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_002",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Bus"
+      ],
+      "en": [
+        "bus"
+      ],
+      "fr": [
+        "bus",
+        "autobus"
+      ],
+      "es": [
+        "autobús",
+        "bus"
+      ],
+      "ar": [
+        "حافلة",
+        "باص"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الحافلة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich fahre mit dem {{Bus}} zur Schule.",
+      "en": "I take the {{bus}} to school.",
+      "fr": "Je prends le {{bus}} pour aller à l'école.",
+      "es": "Voy a la escuela en {{autobús}}.",
+      "ar": "أركب {{الحافلة}} إلى المدرسة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🚌",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_003",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Flugzeug"
+      ],
+      "en": [
+        "plane",
+        "airplane",
+        "aeroplane"
+      ],
+      "fr": [
+        "avion"
+      ],
+      "es": [
+        "avión"
+      ],
+      "ar": [
+        "طائرة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الطائرة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Flugzeug}} landet in Madrid.",
+      "en": "The {{plane}} lands in Madrid.",
+      "fr": "L'{{avion}} atterrit à Madrid.",
+      "es": "El {{avión}} aterriza en Madrid.",
+      "ar": "تهبط {{الطائرة}} في مدريد."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "✈️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_004",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Fahrrad"
+      ],
+      "en": [
+        "bicycle",
+        "bike"
+      ],
+      "fr": [
+        "vélo",
+        "bicyclette"
+      ],
+      "es": [
+        "bicicleta"
+      ],
+      "ar": [
+        "دراجة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الدراجة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Fahrrad}} ist rot.",
+      "en": "The {{bike}} is red.",
+      "fr": "Le {{vélo}} est rouge.",
+      "es": "La {{bicicleta}} es roja.",
+      "ar": "{{الدراجة}} حمراء."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🚲",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_005",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Bahnhof"
+      ],
+      "en": [
+        "station",
+        "train station"
+      ],
+      "fr": [
+        "gare"
+      ],
+      "es": [
+        "estación"
+      ],
+      "ar": [
+        "محطة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "المحطة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Wo ist der {{Bahnhof}}?",
+      "en": "Where is the {{station}}?",
+      "fr": "Où est la {{gare}} ?",
+      "es": "¿Dónde está la {{estación}}?",
+      "ar": "أين {{المحطة}}؟"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🚉",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_006",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Flughafen"
+      ],
+      "en": [
+        "airport"
+      ],
+      "fr": [
+        "aéroport"
+      ],
+      "es": [
+        "aeropuerto"
+      ],
+      "ar": [
+        "مطار"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "المطار"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Flughafen}} ist weit weg.",
+      "en": "The {{airport}} is far away.",
+      "fr": "L'{{aéroport}} est loin.",
+      "es": "El {{aeropuerto}} está lejos.",
+      "ar": "{{المطار}} بعيد."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🛫",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_007",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Fahrkarte",
+        "Ticket"
+      ],
+      "en": [
+        "ticket"
+      ],
+      "fr": [
+        "billet",
+        "ticket"
+      ],
+      "es": [
+        "billete",
+        "boleto"
+      ],
+      "ar": [
+        "تذكرة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "التذكرة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich kaufe eine {{Fahrkarte}}.",
+      "en": "I buy a {{ticket}}.",
+      "fr": "J'achète un {{billet}}.",
+      "es": "Compro un {{billete}}.",
+      "ar": "أشتري {{تذكرة}}."
+    },
+    "notes": {
+      "es": "Spanien: „billete“; Lateinamerika oft „boleto“."
+    },
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🎫",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_008",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Koffer"
+      ],
+      "en": [
+        "suitcase"
+      ],
+      "fr": [
+        "valise"
+      ],
+      "es": [
+        "maleta"
+      ],
+      "ar": [
+        "حقيبة",
+        "حقيبة سفر"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الحقيبة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Koffer}} ist schwer.",
+      "en": "The {{suitcase}} is heavy.",
+      "fr": "La {{valise}} est lourde.",
+      "es": "La {{maleta}} pesa mucho.",
+      "ar": "{{الحقيبة}} ثقيلة."
+    },
+    "notes": {
+      "ar": "„حقيبة“ heißt allgemein „Tasche“; genauer: حقيبة سفر."
+    },
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🧳",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_009",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Straße"
+      ],
+      "en": [
+        "street",
+        "road"
+      ],
+      "fr": [
+        "rue"
+      ],
+      "es": [
+        "calle"
+      ],
+      "ar": [
+        "شارع"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Strasse"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الشارع"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Straße}} ist lang.",
+      "en": "The {{street}} is long.",
+      "fr": "La {{rue}} est longue.",
+      "es": "La {{calle}} es larga.",
+      "ar": "{{الشارع}} طويل."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_010",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Karte",
+        "Landkarte"
+      ],
+      "en": [
+        "map"
+      ],
+      "fr": [
+        "carte",
+        "plan"
+      ],
+      "es": [
+        "mapa"
+      ],
+      "ar": [
+        "خريطة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الخريطة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Wir brauchen eine {{Karte}} von Berlin.",
+      "en": "We need a {{map}} of Berlin.",
+      "fr": "Nous avons besoin d'une {{carte}} de Berlin.",
+      "es": "Necesitamos un {{mapa}} de Berlín.",
+      "ar": "نحتاج إلى {{خريطة}} برلين."
+    },
+    "notes": {
+      "de": "„Karte“ ist mehrdeutig (auch Fahrkarte, Speisekarte); hier: Landkarte/Stadtplan.",
+      "es": "„mapa“ ist maskulin."
+    },
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🗺️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "travel_011",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Hotel"
+      ],
+      "en": [
+        "hotel"
+      ],
+      "fr": [
+        "hôtel"
+      ],
+      "es": [
+        "hotel"
+      ],
+      "ar": [
+        "فندق"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الفندق"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Hotel}} liegt nah am Meer.",
+      "en": "The {{hotel}} is close to the sea.",
+      "fr": "L'{{hôtel}} est près de la mer.",
+      "es": "El {{hotel}} está cerca del mar.",
+      "ar": "{{الفندق}} قريب من البحر."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🏨",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "travel_012",
+    "topic": "travel",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Auto"
+      ],
+      "en": [
+        "car"
+      ],
+      "fr": [
+        "voiture"
+      ],
+      "es": [
+        "coche",
+        "carro",
+        "auto"
+      ],
+      "ar": [
+        "سيارة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "السيارة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Auto}} ist neu.",
+      "en": "The {{car}} is new.",
+      "fr": "La {{voiture}} est neuve.",
+      "es": "El {{coche}} es nuevo.",
+      "ar": "{{السيارة}} جديدة."
+    },
+    "notes": {
+      "es": "Spanien: „coche“; Lateinamerika: „carro“ oder „auto“."
+    },
+    "lessonIds": [
+      "l07_travel"
+    ],
+    "image": "🚗",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_001",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Haus"
+      ],
+      "en": [
+        "house"
+      ],
+      "fr": [
+        "maison"
+      ],
+      "es": [
+        "casa"
+      ],
+      "ar": [
+        "بيت",
+        "منزل"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "البيت"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Haus}} ist groß.",
+      "en": "The {{house}} is big.",
+      "fr": "La {{maison}} est grande.",
+      "es": "La {{casa}} es grande.",
+      "ar": "{{البيت}} كبير."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🏠",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_002",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Wohnung"
+      ],
+      "en": [
+        "apartment",
+        "flat"
+      ],
+      "fr": [
+        "appartement"
+      ],
+      "es": [
+        "piso",
+        "apartamento"
+      ],
+      "ar": [
+        "شقة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الشقة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Wohnung}} ist klein.",
+      "en": "The {{apartment}} is small.",
+      "fr": "L'{{appartement}} est petit.",
+      "es": "El {{piso}} es pequeño.",
+      "ar": "{{الشقة}} صغيرة."
+    },
+    "notes": {
+      "es": "Spanien: „piso“; Lateinamerika: „apartamento“/„departamento“."
+    },
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🏢",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_003",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Zimmer"
+      ],
+      "en": [
+        "room"
+      ],
+      "fr": [
+        "chambre",
+        "pièce"
+      ],
+      "es": [
+        "habitación",
+        "cuarto"
+      ],
+      "ar": [
+        "غرفة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الغرفة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Zimmer}} ist hell.",
+      "en": "The {{room}} is bright.",
+      "fr": "La {{chambre}} est claire.",
+      "es": "La {{habitación}} es luminosa.",
+      "ar": "{{الغرفة}} مضيئة."
+    },
+    "notes": {
+      "fr": "„chambre“ = Schlafzimmer, „pièce“ = Raum allgemein."
+    },
+    "lessonIds": [
+      "l08_home"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "home_004",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Küche"
+      ],
+      "en": [
+        "kitchen"
+      ],
+      "fr": [
+        "cuisine"
+      ],
+      "es": [
+        "cocina"
+      ],
+      "ar": [
+        "مطبخ"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "المطبخ"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Küche}} ist neu.",
+      "en": "The {{kitchen}} is new.",
+      "fr": "La {{cuisine}} est neuve.",
+      "es": "La {{cocina}} es nueva.",
+      "ar": "{{المطبخ}} جديد."
+    },
+    "notes": {
+      "fr": "„cuisine“ heißt auch „Kochen“."
+    },
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🍳",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_005",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tisch"
+      ],
+      "en": [
+        "table"
+      ],
+      "fr": [
+        "table"
+      ],
+      "es": [
+        "mesa"
+      ],
+      "ar": [
+        "طاولة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الطاولة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das Buch liegt auf dem {{Tisch}}.",
+      "en": "The book is on the {{table}}.",
+      "fr": "Le livre est sur la {{table}}.",
+      "es": "El libro está en la {{mesa}}.",
+      "ar": "الكتاب على {{الطاولة}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_006",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Stuhl"
+      ],
+      "en": [
+        "chair"
+      ],
+      "fr": [
+        "chaise"
+      ],
+      "es": [
+        "silla"
+      ],
+      "ar": [
+        "كرسي"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الكرسي"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Stuhl}} ist bequem.",
+      "en": "The {{chair}} is comfortable.",
+      "fr": "La {{chaise}} est confortable.",
+      "es": "La {{silla}} es cómoda.",
+      "ar": "{{الكرسي}} مريح."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🪑",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_007",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Bett"
+      ],
+      "en": [
+        "bed"
+      ],
+      "fr": [
+        "lit"
+      ],
+      "es": [
+        "cama"
+      ],
+      "ar": [
+        "سرير"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "السرير"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich gehe ins {{Bett}}.",
+      "en": "I am going to {{bed}}.",
+      "fr": "Je vais au {{lit}}.",
+      "es": "Me voy a la {{cama}}.",
+      "ar": "أذهب إلى {{السرير}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🛏️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_008",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tür"
+      ],
+      "en": [
+        "door"
+      ],
+      "fr": [
+        "porte"
+      ],
+      "es": [
+        "puerta"
+      ],
+      "ar": [
+        "باب"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الباب"
+      }
+    },
+    "exampleSentences": {
+      "de": "Bitte schließ die {{Tür}}.",
+      "en": "Please close the {{door}}.",
+      "fr": "Ferme la {{porte}}, s'il te plaît.",
+      "es": "Cierra la {{puerta}}, por favor.",
+      "ar": "أغلق {{الباب}} من فضلك."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🚪",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_009",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Fenster"
+      ],
+      "en": [
+        "window"
+      ],
+      "fr": [
+        "fenêtre"
+      ],
+      "es": [
+        "ventana"
+      ],
+      "ar": [
+        "نافذة",
+        "شباك"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "النافذة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Fenster}} ist offen.",
+      "en": "The {{window}} is open.",
+      "fr": "La {{fenêtre}} est ouverte.",
+      "es": "La {{ventana}} está abierta.",
+      "ar": "{{النافذة}} مفتوحة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🪟",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_010",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Schlüssel"
+      ],
+      "en": [
+        "key"
+      ],
+      "fr": [
+        "clé"
+      ],
+      "es": [
+        "llave"
+      ],
+      "ar": [
+        "مفتاح"
+      ]
+    },
+    "acceptedVariants": {
+      "fr": [
+        "clef"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "المفتاح"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich finde den {{Schlüssel}} nicht.",
+      "en": "I can't find the {{key}}.",
+      "fr": "Je ne trouve pas la {{clé}}.",
+      "es": "No encuentro la {{llave}}.",
+      "ar": "لا أجد {{المفتاح}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "image": "🔑",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_011",
+    "topic": "home",
+    "difficulty": "A2",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Kühlschrank"
+      ],
+      "en": [
+        "fridge",
+        "refrigerator"
+      ],
+      "fr": [
+        "frigo",
+        "réfrigérateur"
+      ],
+      "es": [
+        "nevera",
+        "frigorífico"
+      ],
+      "ar": [
+        "ثلاجة"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Kuehlschrank"
+      ],
+      "es": [
+        "refrigerador",
+        "heladera"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الثلاجة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die Milch ist im {{Kühlschrank}}.",
+      "en": "The milk is in the {{fridge}}.",
+      "fr": "Le lait est dans le {{frigo}}.",
+      "es": "La leche está en la {{nevera}}.",
+      "ar": "الحليب في {{الثلاجة}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "home_012",
+    "topic": "home",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Lampe"
+      ],
+      "en": [
+        "lamp"
+      ],
+      "fr": [
+        "lampe"
+      ],
+      "es": [
+        "lámpara"
+      ],
+      "ar": [
+        "مصباح"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "المصباح"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Lampe}} ist kaputt.",
+      "en": "The {{lamp}} is broken.",
+      "fr": "La {{lampe}} est cassée.",
+      "es": "La {{lámpara}} está rota.",
+      "ar": "{{المصباح}} معطل."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l08_home"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_001",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Baum"
+      ],
+      "en": [
+        "tree"
+      ],
+      "fr": [
+        "arbre"
+      ],
+      "es": [
+        "árbol"
+      ],
+      "ar": [
+        "شجرة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الشجرة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Baum}} ist sehr alt.",
+      "en": "The {{tree}} is very old.",
+      "fr": "L'{{arbre}} est très vieux.",
+      "es": "El {{árbol}} es muy viejo.",
+      "ar": "{{الشجرة}} قديمة جدا."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🌳",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_002",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Blume"
+      ],
+      "en": [
+        "flower"
+      ],
+      "fr": [
+        "fleur"
+      ],
+      "es": [
+        "flor"
+      ],
+      "ar": [
+        "زهرة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الزهرة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Blume}} riecht gut.",
+      "en": "The {{flower}} smells good.",
+      "fr": "La {{fleur}} sent bon.",
+      "es": "La {{flor}} huele bien.",
+      "ar": "رائحة {{الزهرة}} طيبة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🌸",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_003",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Sonne"
+      ],
+      "en": [
+        "sun"
+      ],
+      "fr": [
+        "soleil"
+      ],
+      "es": [
+        "sol"
+      ],
+      "ar": [
+        "شمس"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الشمس"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Sonne}} scheint.",
+      "en": "The {{sun}} is shining.",
+      "fr": "Le {{soleil}} brille.",
+      "es": "El {{sol}} brilla.",
+      "ar": "{{الشمس}} مشرقة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "☀️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_004",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Regen"
+      ],
+      "en": [
+        "rain"
+      ],
+      "fr": [
+        "pluie"
+      ],
+      "es": [
+        "lluvia"
+      ],
+      "ar": [
+        "مطر"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "المطر"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Regen}} hört nicht auf.",
+      "en": "The {{rain}} doesn't stop.",
+      "fr": "La {{pluie}} ne s'arrête pas.",
+      "es": "La {{lluvia}} no para.",
+      "ar": "{{المطر}} لا يتوقف."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🌧️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_005",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Meer"
+      ],
+      "en": [
+        "sea"
+      ],
+      "fr": [
+        "mer"
+      ],
+      "es": [
+        "mar"
+      ],
+      "ar": [
+        "بحر"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "البحر"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Meer}} ist blau.",
+      "en": "The {{sea}} is blue.",
+      "fr": "La {{mer}} est bleue.",
+      "es": "El {{mar}} es azul.",
+      "ar": "{{البحر}} أزرق."
+    },
+    "notes": {
+      "es": "„mar“ ist meist maskulin, poetisch auch feminin."
+    },
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🌊",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_006",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Berg"
+      ],
+      "en": [
+        "mountain"
+      ],
+      "fr": [
+        "montagne"
+      ],
+      "es": [
+        "montaña"
+      ],
+      "ar": [
+        "جبل"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الجبل"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Berg}} ist hoch.",
+      "en": "The {{mountain}} is high.",
+      "fr": "La {{montagne}} est haute.",
+      "es": "La {{montaña}} es alta.",
+      "ar": "{{الجبل}} مرتفع."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "⛰️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_007",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Fluss"
+      ],
+      "en": [
+        "river"
+      ],
+      "fr": [
+        "rivière",
+        "fleuve"
+      ],
+      "es": [
+        "río"
+      ],
+      "ar": [
+        "نهر"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "Fluß"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "النهر"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Fluss}} ist breit.",
+      "en": "The {{river}} is wide.",
+      "fr": "La {{rivière}} est large.",
+      "es": "El {{río}} es ancho.",
+      "ar": "{{النهر}} واسع."
+    },
+    "notes": {
+      "fr": "„fleuve“ (m) mündet ins Meer, „rivière“ (f) in einen anderen Fluss."
+    },
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": [
+        "needs_review"
+      ]
+    }
+  },
+  {
+    "id": "nature_008",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Wald"
+      ],
+      "en": [
+        "forest",
+        "woods"
+      ],
+      "fr": [
+        "forêt"
+      ],
+      "es": [
+        "bosque"
+      ],
+      "ar": [
+        "غابة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الغابة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Wir wandern im {{Wald}}.",
+      "en": "We hike in the {{forest}}.",
+      "fr": "Nous faisons une randonnée dans la {{forêt}}.",
+      "es": "Caminamos por el {{bosque}}.",
+      "ar": "نمشي في {{الغابة}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🌲",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_009",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Himmel"
+      ],
+      "en": [
+        "sky"
+      ],
+      "fr": [
+        "ciel"
+      ],
+      "es": [
+        "cielo"
+      ],
+      "ar": [
+        "سماء"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "السماء"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Himmel}} ist klar.",
+      "en": "The {{sky}} is clear.",
+      "fr": "Le {{ciel}} est dégagé.",
+      "es": "El {{cielo}} está despejado.",
+      "ar": "{{السماء}} صافية."
+    },
+    "notes": {
+      "de": "„Himmel“ heißt auch „heaven“ (religiös)."
+    },
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_010",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Tier"
+      ],
+      "en": [
+        "animal"
+      ],
+      "fr": [
+        "animal"
+      ],
+      "es": [
+        "animal"
+      ],
+      "ar": [
+        "حيوان"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الحيوان"
+      }
+    },
+    "exampleSentences": {
+      "de": "Welches {{Tier}} magst du?",
+      "en": "Which {{animal}} do you like?",
+      "fr": "Quel {{animal}} aimes-tu ?",
+      "es": "¿Qué {{animal}} te gusta?",
+      "ar": "أي {{حيوان}} تحب؟"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🐾",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_011",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Hund"
+      ],
+      "en": [
+        "dog"
+      ],
+      "fr": [
+        "chien"
+      ],
+      "es": [
+        "perro"
+      ],
+      "ar": [
+        "كلب"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "m",
+        "article": "der"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الكلب"
+      }
+    },
+    "exampleSentences": {
+      "de": "Der {{Hund}} spielt im Park.",
+      "en": "The {{dog}} is playing in the park.",
+      "fr": "Le {{chien}} joue dans le parc.",
+      "es": "El {{perro}} juega en el parque.",
+      "ar": "{{الكلب}} يلعب في الحديقة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🐕",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_012",
+    "topic": "nature",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Katze"
+      ],
+      "en": [
+        "cat"
+      ],
+      "fr": [
+        "chat"
+      ],
+      "es": [
+        "gato"
+      ],
+      "ar": [
+        "قطة",
+        "قط"
+      ]
+    },
+    "acceptedVariants": {
+      "fr": [
+        "chatte"
+      ],
+      "es": [
+        "gata"
+      ]
+    },
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "القطة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Katze}} schläft.",
+      "en": "The {{cat}} is sleeping.",
+      "fr": "Le {{chat}} dort.",
+      "es": "El {{gato}} duerme.",
+      "ar": "{{القطة}} نائمة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🐈",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "nature_013",
+    "topic": "nature",
+    "difficulty": "A2",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Umwelt"
+      ],
+      "en": [
+        "environment"
+      ],
+      "fr": [
+        "environnement"
+      ],
+      "es": [
+        "medio ambiente"
+      ],
+      "ar": [
+        "بيئة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "البيئة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Wir schützen die {{Umwelt}}.",
+      "en": "We protect the {{environment}}.",
+      "fr": "Nous protégeons l'{{environnement}}.",
+      "es": "Protegemos el {{medio ambiente}}.",
+      "ar": "نحمي {{البيئة}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l09_nature"
+    ],
+    "image": "🌍",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_001",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "adjective",
+    "translations": {
+      "de": [
+        "glücklich"
+      ],
+      "en": [
+        "happy"
+      ],
+      "fr": [
+        "heureux",
+        "content"
+      ],
+      "es": [
+        "feliz",
+        "contento"
+      ],
+      "ar": [
+        "سعيد"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "gluecklich"
+      ],
+      "fr": [
+        "heureuse",
+        "contente"
+      ],
+      "es": [
+        "contenta"
+      ],
+      "ar": [
+        "سعيدة"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Ich bin heute sehr {{glücklich}}.",
+      "en": "I am very {{happy}} today.",
+      "fr": "Je suis très {{heureux}} aujourd'hui.",
+      "es": "Hoy estoy muy {{feliz}}.",
+      "ar": "أنا {{سعيد}} جدا اليوم."
+    },
+    "notes": {
+      "fr": "Weiblich: „heureuse“."
+    },
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "😊",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_002",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "adjective",
+    "translations": {
+      "de": [
+        "traurig"
+      ],
+      "en": [
+        "sad"
+      ],
+      "fr": [
+        "triste"
+      ],
+      "es": [
+        "triste"
+      ],
+      "ar": [
+        "حزين"
+      ]
+    },
+    "acceptedVariants": {
+      "ar": [
+        "حزينة"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Warum bist du {{traurig}}?",
+      "en": "Why are you {{sad}}?",
+      "fr": "Pourquoi es-tu {{triste}} ?",
+      "es": "¿Por qué estás {{triste}}?",
+      "ar": "لماذا أنت {{حزين}}؟"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "😢",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_003",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "adjective",
+    "translations": {
+      "de": [
+        "müde"
+      ],
+      "en": [
+        "tired"
+      ],
+      "fr": [
+        "fatigué"
+      ],
+      "es": [
+        "cansado"
+      ],
+      "ar": [
+        "متعب"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "muede"
+      ],
+      "fr": [
+        "fatiguée"
+      ],
+      "es": [
+        "cansada"
+      ],
+      "ar": [
+        "متعبة",
+        "تعبان"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Nach dem Sport bin ich {{müde}}.",
+      "en": "After sport I am {{tired}}.",
+      "fr": "Après le sport, je suis {{fatigué}}.",
+      "es": "Después del deporte estoy {{cansado}}.",
+      "ar": "بعد الرياضة أنا {{متعب}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "😴",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_004",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "adjective",
+    "translations": {
+      "de": [
+        "wütend",
+        "sauer"
+      ],
+      "en": [
+        "angry"
+      ],
+      "fr": [
+        "en colère",
+        "fâché"
+      ],
+      "es": [
+        "enfadado",
+        "enojado"
+      ],
+      "ar": [
+        "غاضب"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "wuetend"
+      ],
+      "fr": [
+        "fâchée"
+      ],
+      "es": [
+        "enfadada",
+        "enojada"
+      ],
+      "ar": [
+        "غاضبة"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Er ist {{wütend}} auf seine Schwester.",
+      "en": "He is {{angry}} with his sister.",
+      "fr": "Il est {{en colère}} contre sa sœur.",
+      "es": "Está {{enfadado}} con su hermana.",
+      "ar": "هو {{غاضب}} من أخته."
+    },
+    "notes": {
+      "es": "Spanien: „enfadado“; Lateinamerika: „enojado“."
+    },
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "😠",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_005",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Angst"
+      ],
+      "en": [
+        "fear"
+      ],
+      "fr": [
+        "peur"
+      ],
+      "es": [
+        "miedo"
+      ],
+      "ar": [
+        "خوف"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الخوف"
+      }
+    },
+    "exampleSentences": {
+      "de": "Die {{Angst}} geht vorbei.",
+      "en": "The {{fear}} goes away.",
+      "fr": "La {{peur}} passe.",
+      "es": "El {{miedo}} pasa.",
+      "ar": "{{الخوف}} يزول."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_006",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Liebe"
+      ],
+      "en": [
+        "love"
+      ],
+      "fr": [
+        "amour"
+      ],
+      "es": [
+        "amor"
+      ],
+      "ar": [
+        "حب"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الحب"
+      }
+    },
+    "exampleSentences": {
+      "de": "{{Liebe}} ist wichtig.",
+      "en": "{{Love}} is important.",
+      "fr": "L'{{amour}} est important.",
+      "es": "El {{amor}} es importante.",
+      "ar": "{{الحب}} مهم."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "❤️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_007",
+    "topic": "feelings",
+    "difficulty": "A2",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Gespräch"
+      ],
+      "en": [
+        "conversation",
+        "talk"
+      ],
+      "fr": [
+        "conversation"
+      ],
+      "es": [
+        "conversación"
+      ],
+      "ar": [
+        "محادثة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "n",
+        "article": "das"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "la"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "المحادثة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das {{Gespräch}} war interessant.",
+      "en": "The {{conversation}} was interesting.",
+      "fr": "La {{conversation}} était intéressante.",
+      "es": "La {{conversación}} fue interesante.",
+      "ar": "كانت {{المحادثة}} ممتعة."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "🗣️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_008",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Nachricht"
+      ],
+      "en": [
+        "message"
+      ],
+      "fr": [
+        "message"
+      ],
+      "es": [
+        "mensaje"
+      ],
+      "ar": [
+        "رسالة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "le"
+      },
+      "es": {
+        "gender": "m",
+        "article": "el"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الرسالة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Ich schreibe dir eine {{Nachricht}}.",
+      "en": "I am writing you a {{message}}.",
+      "fr": "Je t'écris un {{message}}.",
+      "es": "Te escribo un {{mensaje}}.",
+      "ar": "أكتب لك {{رسالة}}."
+    },
+    "notes": {
+      "de": "„Nachrichten“ (Plural) heißt auch „news“.",
+      "ar": "„رسالة“ heißt auch „Brief“."
+    },
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "✉️",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_009",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Idee"
+      ],
+      "en": [
+        "idea"
+      ],
+      "fr": [
+        "idée"
+      ],
+      "es": [
+        "idea"
+      ],
+      "ar": [
+        "فكرة"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "f",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "f",
+        "definite": "الفكرة"
+      }
+    },
+    "exampleSentences": {
+      "de": "Das ist eine gute {{Idee}}!",
+      "en": "That is a good {{idea}}!",
+      "fr": "C'est une bonne {{idée}} !",
+      "es": "¡Es una buena {{idea}}!",
+      "ar": "هذه {{فكرة}} جيدة!"
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "💡",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_010",
+    "topic": "feelings",
+    "difficulty": "A2",
+    "wordType": "noun",
+    "translations": {
+      "de": [
+        "Meinung"
+      ],
+      "en": [
+        "opinion"
+      ],
+      "fr": [
+        "avis",
+        "opinion"
+      ],
+      "es": [
+        "opinión"
+      ],
+      "ar": [
+        "رأي"
+      ]
+    },
+    "acceptedVariants": {},
+    "grammar": {
+      "de": {
+        "gender": "f",
+        "article": "die"
+      },
+      "fr": {
+        "gender": "m",
+        "article": "l'"
+      },
+      "es": {
+        "gender": "f",
+        "article": "la"
+      },
+      "ar": {
+        "gender": "m",
+        "definite": "الرأي"
+      }
+    },
+    "exampleSentences": {
+      "de": "Jeder Mensch hat eine {{Meinung}}.",
+      "en": "Everyone has an {{opinion}}.",
+      "fr": "Chacun a son {{avis}}.",
+      "es": "Cada persona tiene su {{opinión}}.",
+      "ar": "لكل شخص {{رأي}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_011",
+    "topic": "feelings",
+    "difficulty": "A2",
+    "wordType": "adjective",
+    "translations": {
+      "de": [
+        "nervös"
+      ],
+      "en": [
+        "nervous"
+      ],
+      "fr": [
+        "nerveux",
+        "stressé"
+      ],
+      "es": [
+        "nervioso"
+      ],
+      "ar": [
+        "متوتر"
+      ]
+    },
+    "acceptedVariants": {
+      "de": [
+        "nervoes"
+      ],
+      "fr": [
+        "nerveuse",
+        "stressée"
+      ],
+      "es": [
+        "nerviosa"
+      ],
+      "ar": [
+        "متوترة"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Vor der Prüfung bin ich {{nervös}}.",
+      "en": "Before the exam I am {{nervous}}.",
+      "fr": "Avant l'examen, je suis {{nerveux}}.",
+      "es": "Antes del examen estoy {{nervioso}}.",
+      "ar": "قبل الامتحان أنا {{متوتر}}."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "😬",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  },
+  {
+    "id": "feelings_012",
+    "topic": "feelings",
+    "difficulty": "A1",
+    "wordType": "adjective",
+    "translations": {
+      "de": [
+        "ruhig"
+      ],
+      "en": [
+        "calm",
+        "quiet"
+      ],
+      "fr": [
+        "calme"
+      ],
+      "es": [
+        "tranquilo"
+      ],
+      "ar": [
+        "هادئ"
+      ]
+    },
+    "acceptedVariants": {
+      "es": [
+        "tranquila"
+      ],
+      "ar": [
+        "هادئة"
+      ]
+    },
+    "grammar": {},
+    "exampleSentences": {
+      "de": "Das Meer ist heute {{ruhig}}.",
+      "en": "The sea is {{calm}} today.",
+      "fr": "La mer est {{calme}} aujourd'hui.",
+      "es": "El mar está {{tranquilo}} hoy.",
+      "ar": "البحر {{هادئ}} اليوم."
+    },
+    "notes": {},
+    "lessonIds": [
+      "l10_feelings"
+    ],
+    "image": "😌",
+    "tags": [],
+    "review": {
+      "status": "machine_drafted",
+      "flags": []
+    }
+  }
+]
