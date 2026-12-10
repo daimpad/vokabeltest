@@ -1,0 +1,520 @@
+{
+  "unlock": {
+    "mode": "sequential",
+    "note": "mode 'sequential': Knoten werden freigeschaltet, wenn alle IDs in 'requires' abgeschlossen sind. mode 'open': alles frei."
+  },
+  "structure": {
+    "exerciseCount": 8,
+    "testCount": 8,
+    "starThresholds": [
+      0.7,
+      0.85,
+      1
+    ]
+  },
+  "worlds": [
+    {
+      "id": "world_1",
+      "order": 1,
+      "icon": "🧭",
+      "lessonIds": [
+        "l01_greetings",
+        "l02_numbers_time",
+        "l03_family"
+      ],
+      "boss": {
+        "id": "boss_world_1",
+        "questionCount": 15,
+        "passThreshold": 0.75,
+        "requires": [
+          "l01_greetings",
+          "l02_numbers_time",
+          "l03_family"
+        ]
+      },
+      "title": {
+        "de": "Erste Schritte",
+        "en": "First steps",
+        "fr": "Premiers pas",
+        "es": "Primeros pasos",
+        "ar": "الخطوات الأولى"
+      }
+    },
+    {
+      "id": "world_2",
+      "order": 2,
+      "icon": "🏙️",
+      "lessonIds": [
+        "l04_food",
+        "l05_school",
+        "l06_hobbies",
+        "l07_travel"
+      ],
+      "boss": {
+        "id": "boss_world_2",
+        "questionCount": 18,
+        "passThreshold": 0.75,
+        "requires": [
+          "l04_food",
+          "l05_school",
+          "l06_hobbies",
+          "l07_travel"
+        ]
+      },
+      "title": {
+        "de": "Alltag",
+        "en": "Everyday life",
+        "fr": "Quotidien",
+        "es": "Día a día",
+        "ar": "الحياة اليومية"
+      }
+    },
+    {
+      "id": "world_3",
+      "order": 3,
+      "icon": "🌍",
+      "lessonIds": [
+        "l08_home",
+        "l09_nature",
+        "l10_feelings"
+      ],
+      "boss": {
+        "id": "boss_world_3",
+        "questionCount": 18,
+        "passThreshold": 0.75,
+        "requires": [
+          "l08_home",
+          "l09_nature",
+          "l10_feelings"
+        ]
+      },
+      "title": {
+        "de": "Ich und die Welt",
+        "en": "Me and the world",
+        "fr": "Moi et le monde",
+        "es": "Yo y el mundo",
+        "ar": "أنا والعالم"
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l01_greetings",
+      "order": 1,
+      "worldId": "world_1",
+      "topic": "greetings",
+      "difficulty": "A1",
+      "title": {
+        "de": "Begrüßung und Vorstellung",
+        "en": "Greetings and introductions",
+        "fr": "Salutations et présentations",
+        "es": "Saludos y presentaciones",
+        "ar": "التحية والتعارف"
+      },
+      "description": {
+        "de": "Grüßen, danken, sich vorstellen.",
+        "en": "Greet, thank and introduce yourself.",
+        "fr": "Saluer, remercier, se présenter.",
+        "es": "Saludar, dar las gracias, presentarse.",
+        "ar": "التحية والشكر وتقديم النفس."
+      },
+      "vocabIds": [
+        "greetings_001",
+        "greetings_002",
+        "greetings_003",
+        "greetings_004",
+        "greetings_005",
+        "greetings_006",
+        "greetings_007",
+        "greetings_008",
+        "greetings_009",
+        "greetings_010",
+        "greetings_011"
+      ],
+      "estimatedMinutes": 8,
+      "requires": [],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l02_numbers_time",
+      "order": 2,
+      "worldId": "world_1",
+      "topic": "numbers",
+      "difficulty": "A1",
+      "title": {
+        "de": "Zahlen und Zeit",
+        "en": "Numbers and time",
+        "fr": "Nombres et temps",
+        "es": "Números y tiempo",
+        "ar": "الأعداد والوقت"
+      },
+      "description": {
+        "de": "Zählen und über Zeit sprechen.",
+        "en": "Count and talk about time.",
+        "fr": "Compter et parler du temps.",
+        "es": "Contar y hablar del tiempo.",
+        "ar": "العدّ والحديث عن الوقت."
+      },
+      "vocabIds": [
+        "numbers_001",
+        "numbers_002",
+        "numbers_003",
+        "numbers_004",
+        "numbers_005",
+        "numbers_006",
+        "numbers_007",
+        "numbers_008",
+        "numbers_009",
+        "numbers_010",
+        "numbers_011",
+        "numbers_012"
+      ],
+      "estimatedMinutes": 8,
+      "requires": [
+        "l01_greetings"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l03_family",
+      "order": 3,
+      "worldId": "world_1",
+      "topic": "family",
+      "difficulty": "A1",
+      "title": {
+        "de": "Familie und Freunde",
+        "en": "Family and friends",
+        "fr": "Famille et amis",
+        "es": "Familia y amigos",
+        "ar": "العائلة والأصدقاء"
+      },
+      "description": {
+        "de": "Über Familie und Freundschaft sprechen.",
+        "en": "Talk about family and friendship.",
+        "fr": "Parler de la famille et des amis.",
+        "es": "Hablar de la familia y la amistad.",
+        "ar": "الحديث عن العائلة والصداقة."
+      },
+      "vocabIds": [
+        "family_001",
+        "family_002",
+        "family_003",
+        "family_004",
+        "family_005",
+        "family_006",
+        "family_007",
+        "family_008",
+        "family_009",
+        "family_010",
+        "family_011",
+        "family_012"
+      ],
+      "estimatedMinutes": 9,
+      "requires": [
+        "l02_numbers_time"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l04_food",
+      "order": 4,
+      "worldId": "world_2",
+      "topic": "food",
+      "difficulty": "A1",
+      "title": {
+        "de": "Essen und Trinken",
+        "en": "Food and drink",
+        "fr": "Manger et boire",
+        "es": "Comida y bebida",
+        "ar": "الطعام والشراب"
+      },
+      "description": {
+        "de": "Lebensmittel und Getränke benennen.",
+        "en": "Name foods and drinks.",
+        "fr": "Nommer des aliments et des boissons.",
+        "es": "Nombrar alimentos y bebidas.",
+        "ar": "تسمية الأطعمة والمشروبات."
+      },
+      "vocabIds": [
+        "food_001",
+        "food_002",
+        "food_003",
+        "food_004",
+        "food_005",
+        "food_006",
+        "food_007",
+        "food_008",
+        "food_009",
+        "food_010",
+        "food_011",
+        "food_012"
+      ],
+      "estimatedMinutes": 9,
+      "requires": [
+        "boss_world_1"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l05_school",
+      "order": 5,
+      "worldId": "world_2",
+      "topic": "school",
+      "difficulty": "A1",
+      "title": {
+        "de": "Schule und Bildung",
+        "en": "School and education",
+        "fr": "École et formation",
+        "es": "Escuela y educación",
+        "ar": "المدرسة والتعليم"
+      },
+      "description": {
+        "de": "Wörter für den Schulalltag.",
+        "en": "Words for everyday school life.",
+        "fr": "Les mots de la vie scolaire.",
+        "es": "Palabras para el día a día escolar.",
+        "ar": "كلمات للحياة المدرسية اليومية."
+      },
+      "vocabIds": [
+        "school_001",
+        "school_002",
+        "school_003",
+        "school_004",
+        "school_005",
+        "school_006",
+        "school_007",
+        "school_008",
+        "school_009",
+        "school_010",
+        "school_011",
+        "school_012"
+      ],
+      "estimatedMinutes": 9,
+      "requires": [
+        "l04_food"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l06_hobbies",
+      "order": 6,
+      "worldId": "world_2",
+      "topic": "hobbies",
+      "difficulty": "A1",
+      "title": {
+        "de": "Freizeit und Hobbys",
+        "en": "Free time and hobbies",
+        "fr": "Loisirs et passe-temps",
+        "es": "Tiempo libre y aficiones",
+        "ar": "وقت الفراغ والهوايات"
+      },
+      "description": {
+        "de": "Über Hobbys und Freizeit sprechen.",
+        "en": "Talk about hobbies and free time.",
+        "fr": "Parler de ses loisirs.",
+        "es": "Hablar de aficiones y tiempo libre.",
+        "ar": "الحديث عن الهوايات ووقت الفراغ."
+      },
+      "vocabIds": [
+        "hobbies_001",
+        "hobbies_002",
+        "hobbies_003",
+        "hobbies_004",
+        "hobbies_005",
+        "hobbies_006",
+        "hobbies_007",
+        "hobbies_008",
+        "hobbies_009",
+        "hobbies_010",
+        "hobbies_011",
+        "hobbies_012"
+      ],
+      "estimatedMinutes": 9,
+      "requires": [
+        "l05_school"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l07_travel",
+      "order": 7,
+      "worldId": "world_2",
+      "topic": "travel",
+      "difficulty": "A1",
+      "title": {
+        "de": "Reisen und Mobilität",
+        "en": "Travel and transport",
+        "fr": "Voyages et mobilité",
+        "es": "Viajes y movilidad",
+        "ar": "السفر والتنقل"
+      },
+      "description": {
+        "de": "Unterwegs sein und Orte finden.",
+        "en": "Get around and find places.",
+        "fr": "Se déplacer et trouver son chemin.",
+        "es": "Moverse y encontrar lugares.",
+        "ar": "التنقل وإيجاد الأماكن."
+      },
+      "vocabIds": [
+        "travel_001",
+        "travel_002",
+        "travel_003",
+        "travel_004",
+        "travel_005",
+        "travel_006",
+        "travel_007",
+        "travel_008",
+        "travel_009",
+        "travel_010",
+        "travel_011",
+        "travel_012"
+      ],
+      "estimatedMinutes": 9,
+      "requires": [
+        "l06_hobbies"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l08_home",
+      "order": 8,
+      "worldId": "world_3",
+      "topic": "home",
+      "difficulty": "A1",
+      "title": {
+        "de": "Wohnen und Alltag",
+        "en": "Home and everyday life",
+        "fr": "Logement et vie quotidienne",
+        "es": "Vivienda y vida cotidiana",
+        "ar": "السكن والحياة اليومية"
+      },
+      "description": {
+        "de": "Räume und Gegenstände zu Hause.",
+        "en": "Rooms and objects at home.",
+        "fr": "Pièces et objets de la maison.",
+        "es": "Habitaciones y objetos de casa.",
+        "ar": "الغرف والأشياء في البيت."
+      },
+      "vocabIds": [
+        "home_001",
+        "home_002",
+        "home_003",
+        "home_004",
+        "home_005",
+        "home_006",
+        "home_007",
+        "home_008",
+        "home_009",
+        "home_010",
+        "home_011",
+        "home_012"
+      ],
+      "estimatedMinutes": 9,
+      "requires": [
+        "boss_world_2"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l09_nature",
+      "order": 9,
+      "worldId": "world_3",
+      "topic": "nature",
+      "difficulty": "A1",
+      "title": {
+        "de": "Natur und Umwelt",
+        "en": "Nature and environment",
+        "fr": "Nature et environnement",
+        "es": "Naturaleza y medio ambiente",
+        "ar": "الطبيعة والبيئة"
+      },
+      "description": {
+        "de": "Landschaft, Wetter und Tiere.",
+        "en": "Landscape, weather and animals.",
+        "fr": "Paysages, météo et animaux.",
+        "es": "Paisaje, tiempo y animales.",
+        "ar": "الطبيعة والطقس والحيوانات."
+      },
+      "vocabIds": [
+        "nature_001",
+        "nature_002",
+        "nature_003",
+        "nature_004",
+        "nature_005",
+        "nature_006",
+        "nature_007",
+        "nature_008",
+        "nature_009",
+        "nature_010",
+        "nature_011",
+        "nature_012",
+        "nature_013"
+      ],
+      "estimatedMinutes": 10,
+      "requires": [
+        "l08_home"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    },
+    {
+      "id": "l10_feelings",
+      "order": 10,
+      "worldId": "world_3",
+      "topic": "feelings",
+      "difficulty": "A2",
+      "title": {
+        "de": "Gefühle und Kommunikation",
+        "en": "Feelings and communication",
+        "fr": "Émotions et communication",
+        "es": "Emociones y comunicación",
+        "ar": "المشاعر والتواصل"
+      },
+      "description": {
+        "de": "Gefühle ausdrücken und sich austauschen.",
+        "en": "Express feelings and exchange ideas.",
+        "fr": "Exprimer ses émotions et échanger.",
+        "es": "Expresar emociones y comunicarse.",
+        "ar": "التعبير عن المشاعر وتبادل الآراء."
+      },
+      "vocabIds": [
+        "feelings_001",
+        "feelings_002",
+        "feelings_003",
+        "feelings_004",
+        "feelings_005",
+        "feelings_006",
+        "feelings_007",
+        "feelings_008",
+        "feelings_009",
+        "feelings_010",
+        "feelings_011",
+        "feelings_012"
+      ],
+      "estimatedMinutes": 10,
+      "requires": [
+        "l09_nature"
+      ],
+      "completion": {
+        "minScore": 0.7
+      }
+    }
+  ]
+}

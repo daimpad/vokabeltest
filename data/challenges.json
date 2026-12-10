@@ -1,0 +1,11 @@
+{
+  "challenges": [
+    { "id": "new_words_10", "type": "newWords", "target": 10, "xp": 20 },
+    { "id": "lesson_1", "type": "lessonsCompleted", "target": 1, "xp": 25 },
+    { "id": "correct_15", "type": "correctAnswers", "target": 15, "xp": 20 },
+    { "id": "review_10", "type": "reviewAnswers", "target": 10, "xp": 20 },
+    { "id": "correct_25", "type": "correctAnswers", "target": 25, "xp": 30 },
+    { "id": "new_words_15", "type": "newWords", "target": 15, "xp": 25 },
+    { "id": "survival_1", "type": "survivalRuns", "target": 1, "xp": 15 }
+  ]
+}
