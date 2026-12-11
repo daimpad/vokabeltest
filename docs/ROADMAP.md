@@ -3,10 +3,10 @@
 | Phase | Inhalt | Status |
 |---|---|---|
 | 1 | Repository-Analyse, Planung, Projektstruktur | erledigt |
-| 2 | Wissensbasis, Validierung, Content-Report | offen |
-| 3 | Engines (Bewertung, Fortschritt, XP, Review, Gamification) | offen |
+| 2 | Wissensbasis, Validierung, Content-Report | erledigt |
+| 3 | Engines (Bewertung, Fortschritt, XP, Review, Gamification) + Unit-/Integrationstests | erledigt |
 | 4 | Benutzeroberfläche, Übungsformate, RTL | offen |
-| 5 | Unit-, Integrations-, E2E-Tests | offen |
+| 5 | E2E-Tests, Cross-Browser, Accessibility-Prüfung | offen (Unit/Integration in Phase 3 erledigt) |
 | 6 | CI, GitHub-Pages-Deployment, README | offen |
 
 ## Repository-Ausgangslage (Phase 1)
